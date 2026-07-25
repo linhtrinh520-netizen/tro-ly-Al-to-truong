@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý AI Tổ trưởng chuyên môn Tiểu học - Cùng cô giáo Linh",
+  "description": "Hệ thống Trợ lý AI toàn diện dành cho Tổ trưởng chuyên môn trường Tiểu học - Hỗ trợ lập kế hoạch, phân công, soạn giáo án CV 2345, dự giờ, duyệt hồ sơ, chuyên đề, SHCM và quản lý văn bản.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
